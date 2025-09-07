@@ -27,6 +27,8 @@ resource "aws_instance" "default" {
     module.vpc.sg_allow_80,
   ]
 
+  ipv6_address_count = 1
+
   key_name = aws_key_pair.default.key_name
 }
 
