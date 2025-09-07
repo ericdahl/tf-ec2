@@ -1,6 +1,7 @@
 terraform.tfstate*
 .terraform/
 terraform.tfvars
+.terraform.lock.hcl
 
 
 *.iml
