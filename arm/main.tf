@@ -53,8 +53,8 @@ resource "aws_security_group_rule" "allow_22" {
 resource "aws_security_group_rule" "allow_icmp" {
   security_group_id = aws_security_group.instance.id
   type              = "ingress"
-  from_port         = -1 
-  to_port           = -1 
+  from_port         = -1
+  to_port           = -1
   protocol          = "icmp"
   cidr_blocks       = var.admin_cidrs
 }
